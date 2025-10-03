@@ -1,0 +1,126 @@
+/* Reset some default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Body styling */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #333;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  max-width: 500px;
+  padding: 20px;
+}
+
+/* Box styling */
+.box {
+  background: #fff;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Title */
+.title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #764ba2;
+  margin-bottom: 20px;
+}
+
+.title i {
+  font-size: 1.8rem;
+}
+
+.title h2 {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+/* Input field */
+.input-field {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-field input {
+  flex: 1;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+  outline: none;
+  transition: 0.3s;
+  font-size: 1rem;
+}
+
+.input-field input:focus {
+  border-color: #764ba2;
+  box-shadow: 0 0 6px rgba(118, 75, 162, 0.4);
+}
+
+/* Button */
+.input-field button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #764ba2;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.input-field button:hover {
+  background: #5a357d;
+  transform: translateY(-2px);
+}
+
+/* Task list */
+#list {
+  list-style: none;
+}
+
+#list li {
+  background: #f9f9f9;
+  padding: 12px 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+#list li:hover {
+  background: #f0e8f8;
+}
+
+/* Icon buttons inside tasks */
+#list li i {
+  cursor: pointer;
+  margin-left: 10px;
+  font-size: 1.2rem;
+  color: #764ba2;
+  transition: 0.2s;
+}
+
+#list li i:hover {
+  color: #5a357d;
+  transform: scale(1.2);
+}
